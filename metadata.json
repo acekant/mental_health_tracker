@@ -1,0 +1,6 @@
+{
+  "name": "HealthTracker",
+  "description": "AI-Powered Nutrition & Hydration Companion using Gemini 3.5 Flash and MERN stack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

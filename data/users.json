@@ -1,0 +1,40 @@
+[
+  {
+    "id": "default_user",
+    "name": "Guest User",
+    "email": "dkuarya@gmail.com",
+    "goals": {
+      "calories": 2000,
+      "protein": 130,
+      "carbs": 250,
+      "fat": 65,
+      "water": 2500
+    }
+  },
+  {
+    "id": "user_qblad5nak",
+    "name": "virat",
+    "email": "virat@gmail.com",
+    "password": "virat123",
+    "goals": {
+      "calories": 2000,
+      "protein": 130,
+      "carbs": 250,
+      "fat": 65,
+      "water": 2500
+    }
+  },
+  {
+    "id": "user_zuy5u9w12",
+    "name": "vamik",
+    "email": "vamik@gmail.com",
+    "password": "hgdsajhgasd",
+    "goals": {
+      "calories": 2000,
+      "protein": 120,
+      "carbs": 250,
+      "fat": 65,
+      "water": 3000
+    }
+  }
+]

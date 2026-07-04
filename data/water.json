@@ -1,0 +1,32 @@
+[
+  {
+    "id": "water_w1j1ok9m6",
+    "userId": "vamik@gmail.com",
+    "amountMl": 500,
+    "loggedAt": "2026-07-04T05:33:02.219Z"
+  },
+  {
+    "id": "water_hk1wxc1qe",
+    "userId": "vamik@gmail.com",
+    "amountMl": 1000,
+    "loggedAt": "2026-07-04T05:33:04.036Z"
+  },
+  {
+    "id": "water_atvrv71yl",
+    "userId": "vamik@gmail.com",
+    "amountMl": 500,
+    "loggedAt": "2026-07-04T05:33:05.418Z"
+  },
+  {
+    "id": "water_a6dnupdst",
+    "userId": "vamik@gmail.com",
+    "amountMl": 500,
+    "loggedAt": "2026-07-04T05:35:28.035Z"
+  },
+  {
+    "id": "water_pn8ufjiep",
+    "userId": "vamik@gmail.com",
+    "amountMl": 500,
+    "loggedAt": "2026-07-04T06:19:10.017Z"
+  }
+]

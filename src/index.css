@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@layer utilities {
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  @keyframes waveMotion {
+    0%, 100% {
+      clip-path: polygon(0% 45%, 16% 44%, 33% 50%, 54% 60%, 70% 61%, 84% 59%, 100% 52%, 100% 100%, 0% 100%);
+    }
+    50% {
+      clip-path: polygon(0% 48%, 13% 55%, 32% 56%, 51% 52%, 67% 45%, 83% 43%, 100% 48%, 100% 100%, 0% 100%);
+    }
+  }
+
+  .waves {
+    animation: waveMotion 4s ease-in-out infinite;
+  }
+}
